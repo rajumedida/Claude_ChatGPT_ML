@@ -6,10 +6,9 @@ A compact code base for the Herts 7PAM2002 Individual Assignment that trains and
 
 | File | Purpose |
 |------|---------|
-| 25024450_chatgpt.ipynb | ChatGPT-built classifier pipeline |
-| 25024450_claude.ipynb | Claude-built classifier pipeline |
-| MLNN_assignment_data_2026A.xlsx | The dataset |
-| requirements.txt | Python dependencies |
+| Kanakaraju_medida_25024450_chatgpt_code.ipynb | ChatGPT-built classifier pipeline |
+| Kanakaraju_medida_25024450_claude_code.ipynb | Claude-built classifier pipeline |
+
 
 ## What the code does
 
